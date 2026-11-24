@@ -37,7 +37,7 @@ from app.ui.theme import inject_theme
 # --- Page configuration (must be the first Streamlit call) ---
 st.set_page_config(
     page_title="Personal Study Room",
-    page_icon="📚",
+    page_icon="app/static/blank.png",  # fully transparent: the browser tab shows no logo (a browser cannot have "none")
     layout="wide",
     initial_sidebar_state="collapsed",  # the Library panel opens from the top bar
 )

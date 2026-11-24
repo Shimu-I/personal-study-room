@@ -1,6 +1,6 @@
 # 🧪 Testing Status — Personal Study Room
 
-**Current build:** v20 · Phase 15 (`personal-study-room-v20-full.zip`)
+**Current build:** v22 · Phase 17 (`personal-study-room-v20-full.zip` + `personal-study-room-v21-patch.zip`)
 **Last updated:** 2026-11-24
 
 This file answers three questions:
@@ -249,7 +249,7 @@ Then hard-refresh the browser tab (**Ctrl+Shift+R**) and fill the **Your result*
 
 | # | Test | Expected | Your result |
 |---|---|---|---|
-| 1 | Sidebar bottom (open the app first) | `Version v20 · Phase 15` | ☐ |
+| 1 | Sidebar bottom (open the app first) | `Version v22 · Phase 17` | ☐ |
 | 2 | Look of the page | Cream background, lavender left menu, navy active "Study Library" button | ☐ |
 | 3 | Header | Green pill "Connected · qwen2.5:3b" | ☐ |
 | 4 | Upload a **text** PDF | ✓ Ready + chunk count | ☐ |
@@ -408,3 +408,25 @@ Paste any of these in the chat and I'll update this file:
 | 97 | Home on your phone | The picture fits the width, no sideways scrolling; if the browser has WebGL off a short message shows instead | ☐ not tested |
 
 Tested by me: headless Chromium (desktop 1440 px and phone 390 px), click and reset work, no page errors, no horizontal overflow; 52 automatic tests pass. Not tested: a real GPU, Firefox, Safari, a real phone.
+
+### v21 additions (items 98–99)
+| # | Where | What to check | Status |
+|---|---|---|---|
+| 98 | Any page, scroll down | The top bar stays fixed at the top of the window. On a phone it is one row you can swipe sideways | ☐ not tested |
+| 99 | Study Library with no PDF; Export panel; upload box; chat box | Disabled buttons (Clear chat, Generate, suggestions) show dark readable text on a tinted dashed box; the chat box hint and "Limit 200MB" text are easy to read. **Tell me any text that is still too light** | ☐ not tested |
+
+Tested by me: headless Chromium at 1440 px and 390 px: the bar stays at the top after scrolling on Home and inside the app, no sideways page scrolling, 52 automatic tests pass. Not tested: a real phone, Firefox, Safari.
+
+### v22 additions (item 100)
+| # | Where | What to check | Status |
+|---|---|---|---|
+| 100 | Browser tab | The tab shows only the title, with no logo/emoji before it (hard-refresh, Ctrl+Shift+R; Brave may cache the old icon, so close and reopen the tab) | ☐ not tested |
+
+Tested by me: the page icon is now a fully transparent image; page loads with no errors. A browser cannot have *no* icon, so a blank space is the closest possible.
+
+### v22 additions (item 100)
+| # | Where | What to check | Status |
+|---|---|---|---|
+| 100 | Browser tab | The tab shows only the title "Personal Study Room", with no icon. A browser cannot have no icon at all, so a fully transparent one is used. The default icon may flash for a moment while the page loads; Ctrl+Shift+R after restarting clears a cached one | ☐ not tested |
+
+Tested by me: the icon the page serves (fetched in headless Chromium) is 32x32 and fully transparent. Not tested: how Brave, Firefox or Safari draw the tab.

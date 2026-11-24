@@ -74,7 +74,20 @@ h3 { font-size: 1.3rem !important; font-weight: 600 !important; }
 button[kind="primary"], button[kind="primary"]:focus { background: var(--psr-primary) !important; border-color: var(--psr-primary) !important; color: #FFF4E6 !important; }
 button[kind="primary"] p { color: #FFF4E6 !important; }
 button[kind="primary"]:hover { background: var(--psr-primary-hover) !important; border-color: var(--psr-primary-hover) !important; }
-button:disabled { opacity: .6; cursor: not-allowed; }
+/* Disabled controls: keep the text readable (v21). Not faded with opacity; a flat tint with dark text instead. */
+button:disabled, .stButton > button:disabled, .stDownloadButton > button:disabled {
+  opacity: 1 !important; cursor: not-allowed; background: #EDE4D6 !important; border: 1.5px dashed #B7A9C9 !important; color: #4A5576 !important;
+}
+button:disabled p, .stButton > button:disabled p, .stDownloadButton > button:disabled p { color: #4A5576 !important; }
+button[kind="primary"]:disabled, .stDownloadButton > button[kind="primary"]:disabled { background: #D4D9E6 !important; border: 1.5px dashed #8F9AB8 !important; color: #2F3856 !important; }
+button[kind="primary"]:disabled p { color: #2F3856 !important; }
+/* small hints, placeholders and uploader text */
+textarea:disabled, input:disabled { color: #4A5576 !important; -webkit-text-fill-color: #4A5576 !important; opacity: 1 !important; }
+textarea:disabled::placeholder { color: #4A5576 !important; -webkit-text-fill-color: #4A5576 !important; opacity: 1 !important; }
+[data-testid="stChatInput"] { opacity: 1 !important; }
+::placeholder { color: #5B6685 !important; opacity: 1 !important; }
+[data-testid="stFileUploaderDropzoneInstructions"] span, [data-testid="stFileUploaderDropzoneInstructions"] small { color: var(--psr-text-2) !important; }
+[data-testid="stCaptionContainer"] p, .stCaption p { color: var(--psr-text-2) !important; }
 button:focus-visible, textarea:focus-visible, input:focus-visible, [role="button"]:focus-visible, summary:focus-visible {
   outline: 3px solid var(--psr-lavender) !important; outline-offset: 2px;
 }
@@ -217,12 +230,21 @@ body:has(.psr-site-flag) [data-testid="stMainBlockContainer"] { max-width: 1120p
 /* marker spans take no space */
 .element-container:has(.psr-site-flag), .element-container:has(.psr-appnav), [data-testid="stElementContainer"]:has(.psr-site-flag), [data-testid="stElementContainer"]:has(.psr-appnav) { display: none; }
 
+/* top bars: FIXED to the top of the window (v21). They stay while the page scrolls.
+   The Streamlit header (transparent, holds the menu) is put behind the bar so it cannot overlap the buttons. */
+[data-testid="stHeader"] { z-index: 1 !important; }
+[data-testid="stHorizontalBlock"]:has(.psr-sitenav), [data-testid="stHorizontalBlock"]:has(.psr-appnav) {
+  position: sticky !important; top: 0; z-index: 1000; background: var(--psr-bg); padding: .55rem 0 .6rem;
+  border-bottom: 1px solid var(--psr-border); box-shadow: 0 6px 14px -10px rgba(76,90,125,.35);
+}
 /* top bars: one row that wraps on small screens instead of stacking 9 buttons */
 [data-testid="stHorizontalBlock"]:has(.psr-sitenav), [data-testid="stHorizontalBlock"]:has(.psr-appnav) { flex-wrap: wrap !important; gap: .5rem !important; }
 [data-testid="stHorizontalBlock"]:has(.psr-sitenav) > [data-testid="column"], [data-testid="stHorizontalBlock"]:has(.psr-appnav) > [data-testid="column"] { min-width: 0 !important; }
 @media (max-width: 900px) {
-  [data-testid="stHorizontalBlock"]:has(.psr-sitenav) > [data-testid="column"]:first-child { flex: 1 1 100% !important; }
-  [data-testid="stHorizontalBlock"]:has(.psr-sitenav) > [data-testid="column"], [data-testid="stHorizontalBlock"]:has(.psr-appnav) > [data-testid="column"] { flex: 1 1 30% !important; width: auto !important; }
+  /* phones: ONE row you can swipe sideways, so the fixed bar does not cover the screen */
+  [data-testid="stHorizontalBlock"]:has(.psr-sitenav), [data-testid="stHorizontalBlock"]:has(.psr-appnav) { flex-wrap: nowrap !important; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  [data-testid="stHorizontalBlock"]:has(.psr-sitenav) > [data-testid="column"]:first-child { display: none !important; }
+  [data-testid="stHorizontalBlock"]:has(.psr-sitenav) > [data-testid="column"], [data-testid="stHorizontalBlock"]:has(.psr-appnav) > [data-testid="column"] { flex: 0 0 auto !important; width: auto !important; min-width: max-content !important; }
 }
 
 .psr-topbar-brand { display: flex; align-items: center; gap: 12px; padding: 4px 0; }

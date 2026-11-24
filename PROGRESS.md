@@ -1,6 +1,6 @@
 # 📊 PROGRESS — Personal Study Room
 
-**Last updated:** 2026-11-24 · **Current build:** v20 · Phase 15 · **Zip to use:** `personal-study-room-v20-full.zip` (full project)
+**Last updated:** 2026-11-24 · **Current build:** v22 · Phase 17 · **Zip to use:** `personal-study-room-v22-patch.zip` (small update on top of v21, installed with its `install.sh`)
 
 This is the one-page dashboard. Details live in `RUN_LOG.md` (what to run)
 and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
@@ -9,7 +9,7 @@ and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
 
 ## 1. How far are we?
 
-**Phases built: 15 of 15 (Phases 1–15, counting 3.5–3.9 as part of Phase 3). Tested by you: 3 of 15.**
+**Phases built: 17 of 17 (Phases 1–17, counting 3.5–3.9 as part of Phase 3). Tested by you: 3 of 17.**
 
 `[████████████████████]  100 % built`
 
@@ -31,6 +31,9 @@ and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
 | 13 | Top navigation everywhere, Library panel, scrolling Home, User guide, About with technical info (v18) | ✅ | ⏳ not yet |
 | 14 | Documentation section (15 parts, search, diagrams), LICENSE, README/portfolio fixes, phone fixes (v19) | ✅ | ⏳ not yet |
 | 15 | Interactive 3D Home picture (three.js, offline), folder-structure check, README tree, test counts (v20) | ✅ | ⏳ not yet |
+| 16 | Fixed top bar on every page; readable disabled buttons, placeholders and small hints (v21 patch) | ✅ | ⏳ not yet |
+| 17 | Browser-tab logo removed (transparent tab icon), safer patch installer (v22 patch) | ✅ | ⏳ not yet |
+| 17 | Browser-tab logo removed; installer clean-up made safe (v22 patch) | ✅ | ⏳ not yet |
 
 ---
 
@@ -44,7 +47,7 @@ and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
 | ☐ **Items left for you to test (v20 checklist)** | **97** |
 | ☐ One-time setup steps pending (see `RUN_LOG.md`) | **6** |
 
-**Your remaining work in total: 6 setup steps + 97 tests.** The tests take
+**Your remaining work in total: 6 setup steps + 100 tests.** The tests take
 roughly 110–150 minutes once the app is running.
 
 ---
@@ -52,10 +55,10 @@ roughly 110–150 minutes once the app is running.
 ## 3. What you still need to do (in order)
 
 1. ☐ `sudo apt install tesseract-ocr`
-2. ☐ Use the v20 full zip (commands in `RUN_LOG.md`)
-3. ☐ Restart the app, hard-refresh (Ctrl+Shift+R); check the footer says `Version v20 · Phase 15`
+2. ☐ Use the v20 full zip, then the v21 patch (`bash install.sh`) (commands in `RUN_LOG.md`)
+3. ☐ Restart the app, hard-refresh (Ctrl+Shift+R); check the footer says `Version v22 · Phase 17`
 4. ☐ Re-upload your PDFs in the chat you want; press **Run OCR** on scanned ones
-5. ☐ Work through the 97-item checklist in `TESTING_STATUS.md` §4
+5. ☐ Work through the 100-item checklist in `TESTING_STATUS.md` §4
 6. ☐ Tell me results (screenshots / "item 7 failed") so I can fix before Phase 5
 
 ---
@@ -68,4 +71,4 @@ roughly 110–150 minutes once the app is running.
 
 ## 5. History of zips
 
-v1 ✅ ran · v2 ✅ ran · v3 ✅ ran · v4 ✅ applied · v5–v19 ⏳ superseded by v20 · **v20 = full project zip (adds the interactive 3D Home picture), use this one**
+v1 ✅ ran · v2 ✅ ran · v3 ✅ ran · v4 ✅ applied · v5–v19 ⏳ superseded by v20 · v20 = full project zip · **v21 = small patch on top of v20 (fixed top bar, readable text), use v20 then v21**

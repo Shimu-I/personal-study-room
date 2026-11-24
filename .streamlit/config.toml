@@ -1,0 +1,26 @@
+# Streamlit settings for Personal Study Room.
+
+[theme]
+# Light "Lavender Dusk" theme (v17). Fine details live in styles/theme.css.
+base = "light"
+primaryColor = "#4C5A7D"
+backgroundColor = "#FFF4E6"
+secondaryBackgroundColor = "#EFE9F7"
+textColor = "#2A3350"
+font = "sans serif"
+
+[server]
+# Streamlit's file watcher inspects every installed package for hot-reload,
+# and PyTorch's internals make it print "Examining the path of torch.classes
+# raised ...". Turning the watcher off removes that warning and a little CPU
+# work. Trade-off: after editing a .py file you refresh the browser tab
+# (or press "R") instead of it reloading by itself.
+fileWatcherType = "none"
+
+[client]
+# "minimal" hides the Deploy button; this is a local-only app.
+toolbarMode = "minimal"
+
+[browser]
+# No usage-statistics ping — this app is meant to be fully local.
+gatherUsageStats = false

@@ -47,10 +47,12 @@ setTimeout(function () {
 def flush_scroll_top():
     """After a page change, start at the top (on phones Streamlit otherwise keeps the old scroll position)."""
     if st.session_state.pop("_to_top", False):
-        run_script("""setTimeout(function () {
+        # Repeated a few times: Streamlit scrolls a page with a chat box to its bottom a moment after drawing it,
+        # which would hide the title behind the fixed top bar.
+        run_script("""[120, 500, 1200].forEach(function (ms) { setTimeout(function () {
           var d = window.parent.document, m = d.querySelector('.main') || d.querySelector('[data-testid="stMain"]');
           if (m) { m.scrollTo(0, 0); } window.parent.scrollTo(0, 0);
-        }, 120);""")
+        }, ms); });""")
 
 
 def library_button(label: str, key: str, **kwargs):

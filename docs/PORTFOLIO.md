@@ -15,7 +15,7 @@
 
 **Results:** 52 automated tests and 85 browser checks passed; real answer quality and speed are still being measured.
 
-**Links:** [GitHub](https://github.com/your-username/personal-study-room) | [Live Demo](#) | [View Details](#view-details)
+**Links:** [GitHub](https://github.com/Shimu-I/personal-study-room) | [View Details](#view-details)
 
 ---
 

@@ -1,6 +1,6 @@
 # 🧪 Testing Status — Personal Study Room
 
-**Current build:** v22 · Phase 17 (`personal-study-room-v20-full.zip` + `personal-study-room-v21-patch.zip`)
+**Current build:** v23 · Phase 18 (`personal-study-room-v20-full.zip` + `personal-study-room-v21-patch.zip`)
 **Last updated:** 2026-11-24
 
 This file answers three questions:
@@ -249,7 +249,7 @@ Then hard-refresh the browser tab (**Ctrl+Shift+R**) and fill the **Your result*
 
 | # | Test | Expected | Your result |
 |---|---|---|---|
-| 1 | Sidebar bottom (open the app first) | `Version v22 · Phase 17` | ☐ |
+| 1 | Sidebar bottom (open the app first) | `Version v23 · Phase 18` | ☐ |
 | 2 | Look of the page | Cream background, lavender left menu, navy active "Study Library" button | ☐ |
 | 3 | Header | Green pill "Connected · qwen2.5:3b" | ☐ |
 | 4 | Upload a **text** PDF | ✓ Ready + chunk count | ☐ |
@@ -430,3 +430,11 @@ Tested by me: the page icon is now a fully transparent image; page loads with no
 | 100 | Browser tab | The tab shows only the title "Personal Study Room", with no icon. A browser cannot have no icon at all, so a fully transparent one is used. The default icon may flash for a moment while the page loads; Ctrl+Shift+R after restarting clears a cached one | ☐ not tested |
 
 Tested by me: the icon the page serves (fetched in headless Chromium) is 32x32 and fully transparent. Not tested: how Brave, Firefox or Safari draw the tab.
+
+### v23 additions (items 101–102)
+| # | Where | What to check | Status |
+|---|---|---|---|
+| 101 | Open the app, click Converter, then Study Library | Each page opens at the top: the page title is visible under the fixed top bar, not hidden | ☐ not tested |
+| 102 | github.com/Shimu-I/personal-study-room | README shows the hero picture, the 2x2 screenshots, the diagram; the root has only code, scripts, LICENSE and README (trackers are in `docs/`) | ☐ not tested |
+
+Tested by me: headless Chromium, pages open at scroll position 0 after switching tools; screenshots in `assets/` taken from a clean copy with no personal data and show empty states (no answers). Not tested: how GitHub renders the README tables.

@@ -310,7 +310,7 @@ Answer text, flashcard text and speed will differ from run to run and from machi
 **Method.** Three layers, each limited in what it proves.
 1. **Automatic tests** (`./run_tests.sh`, 52 tests). They check logic and that every screen opens.
 2. **Browser checks** in a development sandbox: headless Chromium driving the real app, with a fake Ollama server and stand-in embeddings. 85 checks passed before the Activity and later releases; later releases were checked screen by screen with screenshots at 1440 and 390 px widths.
-3. **Your own testing.** A numbered checklist in `TESTING_STATUS.md`. Most items are still waiting for results from a real machine.
+3. **Your own testing.** A numbered checklist in `docs/TESTING_STATUS.md`. Most items are still waiting for results from a real machine.
 
 **Automatic tests**
 

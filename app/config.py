@@ -12,8 +12,8 @@ the model later is a one-line edit instead of hunting through the code.
 # (Ollama doesn't publish separate "base" models — qwen2.5:3b IS the
 # instruct-tuned version, even without "-instruct" in the tag.)
 # Shown in the sidebar footer so you always know which update you are running.
-# (Matches the zip name: personal-study-room-v22-... -> "v22".)
-APP_VERSION = "v22 · Phase 17"
+# (Matches the zip name: personal-study-room-v23-... -> "v23".)
+APP_VERSION = "v23 · Phase 18"
 
 DEFAULT_MODEL = "qwen2.5:3b"
 
@@ -86,5 +86,5 @@ RESEARCH_TOP_K = 4
 
 # --- About / footer (v18) ---
 # Shown in the footer and on the About page only when you fill them in.
-GITHUB_URL = ""        # e.g. "https://github.com/<you>/personal-study-room"
+GITHUB_URL = "https://github.com/Shimu-I/personal-study-room"        # e.g. "https://github.com/<you>/personal-study-room"
 AUTHOR_NAME = ""       # e.g. "Your Name"

@@ -1,6 +1,6 @@
 # 📊 PROGRESS — Personal Study Room
 
-**Last updated:** 2026-11-24 · **Current build:** v23 · Phase 18 · **Zip to use:** `personal-study-room-v22-patch.zip` (small update on top of v21, installed with its `install.sh`)
+**Last updated:** 2026-11-24 · **Current build:** v24 · Phase 19 · **Zip to use:** `personal-study-room-v22-patch.zip` (small update on top of v21, installed with its `install.sh`)
 
 This is the one-page dashboard. Details live in `RUN_LOG.md` (what to run)
 and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
@@ -9,7 +9,7 @@ and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
 
 ## 1. How far are we?
 
-**Phases built: 18 of 18 (Phases 1–18, counting 3.5–3.9 as part of Phase 3). Tested by you: 3 of 18.**
+**Phases built: 19 of 19 (Phases 1–19, counting 3.5–3.9 as part of Phase 3). Tested by you: 3 of 19.**
 
 `[████████████████████]  100 % built`
 
@@ -34,6 +34,7 @@ and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
 | 16 | Fixed top bar on every page; readable disabled buttons, placeholders and small hints (v21 patch) | ✅ | ⏳ not yet |
 | 17 | Browser-tab logo removed (transparent tab icon), safer patch installer (v22 patch) | ✅ | ⏳ not yet |
 | 18 | Short visual README with screenshots, trackers moved into `docs/`, scroll-to-top fix for the fixed bar, repo links filled in (v23 patch) | ✅ | ⏳ not yet |
+| 19 | README with summary, problem (no power or Wi-Fi), features with examples; User Manual; embedding model loads from disk first so it never waits for the internet (v24 patch) | ✅ | ⏳ not yet |
 | 17 | Browser-tab logo removed; installer clean-up made safe (v22 patch) | ✅ | ⏳ not yet |
 
 ---
@@ -48,7 +49,7 @@ and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
 | ☐ **Items left for you to test (v20 checklist)** | **97** |
 | ☐ One-time setup steps pending (see `RUN_LOG.md`) | **6** |
 
-**Your remaining work in total: 6 setup steps + 102 tests.** The tests take
+**Your remaining work in total: 6 setup steps + 104 tests.** The tests take
 roughly 110–150 minutes once the app is running.
 
 ---
@@ -57,9 +58,9 @@ roughly 110–150 minutes once the app is running.
 
 1. ☐ `sudo apt install tesseract-ocr`
 2. ☐ Use the v20 full zip, then the v21 patch (`bash install.sh`) (commands in `RUN_LOG.md`)
-3. ☐ Restart the app, hard-refresh (Ctrl+Shift+R); check the footer says `Version v23 · Phase 18`
+3. ☐ Restart the app, hard-refresh (Ctrl+Shift+R); check the footer says `Version v24 · Phase 19`
 4. ☐ Re-upload your PDFs in the chat you want; press **Run OCR** on scanned ones
-5. ☐ Work through the 102-item checklist in `TESTING_STATUS.md` §4
+5. ☐ Work through the 104-item checklist in `TESTING_STATUS.md` §4
 6. ☐ Tell me results (screenshots / "item 7 failed") so I can fix before Phase 5
 
 ---

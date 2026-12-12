@@ -184,12 +184,12 @@ def render_home():
     # ---- About
     st.markdown('<div id="psr-about"></div><div class="psr-h2">Why this exists</div>', unsafe_allow_html=True)
     a, b = st.columns(2, gap="large")
-    a.markdown("**The problem.** Most AI study tools ask you to upload your private books and notes to a website, "
-               "re-read the whole document for every question, and charge a monthly fee. "
-               "Not everyone can or wants to do that.")
+    a.markdown("**The problem.** Most AI study tools need the internet, ask you to upload your private books and notes "
+               "to a website, and charge a monthly fee. When the Wi-Fi or the power is out, studying with them stops.")
     b.markdown("**What this does.** Personal Study Room reads your files once, on your computer. "
                "When you ask something, it finds the few relevant passages and a small local AI model answers from them, "
-               "citing the pages so you can check.")
+               "citing the pages so you can check. Once set up it needs no internet, so a laptop on battery can keep "
+               "you studying through a power cut or a Wi-Fi outage.")
 
     # ---- Features (a plain list, not a wall of cards)
     st.markdown('<div id="psr-features"></div><div class="psr-h2">What you can do</div>'

@@ -27,7 +27,12 @@ def get_embedder():
     after that (including across chats) reuses the cached instance.
     """
     from sentence_transformers import SentenceTransformer
-    return SentenceTransformer(EMBEDDING_MODEL_NAME)
+    # Offline first: load from the files already on disk, so there is no network wait when
+    # Wi-Fi is off. Only if the model has never been downloaded do we go online (one time).
+    try:
+        return SentenceTransformer(EMBEDDING_MODEL_NAME, local_files_only=True)
+    except Exception:
+        return SentenceTransformer(EMBEDDING_MODEL_NAME)
 
 
 def embed_passages(texts: list) -> list:

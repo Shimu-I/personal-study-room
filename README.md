@@ -12,18 +12,42 @@ Free · private · runs on your computer, no GPU and no cloud.</p>
 
 <p align="center"><img src="assets/home.png" alt="Home page with the interactive 3D pages" width="900"></p>
 
-## What it does
+## Summary
 
-Add a PDF, ask a question, and a small local model (`qwen2.5:3b` through Ollama) answers from the most relevant passages and **cites the page**. Click a citation to open the original page with the text marked. Nothing is uploaded anywhere.
+Personal Study Room is a local study app. Add your own PDFs, ask a question, and a small AI model running on your computer answers from your files and **cites the page**. Once it is set up it needs **no internet**, so you can keep studying when the Wi-Fi is down or the power is out (on a laptop battery).
 
-## Tools
+## Problem
+
+I started this for the days when there is **no electricity or no Wi-Fi** and I still need to study. Most AI study tools:
+
+- stop working without the internet,
+- need your private books and notes uploaded to a website,
+- charge a monthly fee, and
+- give answers with no way to check them.
+
+## Solution
+
+Everything runs on your own machine: a local model (`qwen2.5:3b` through Ollama), a local search index (ChromaDB) and your own files. Every answer shows the pages it used, and one click opens the original page with the text marked, so you can check it. Download the model once while you have internet; after that it works offline.
+
+## Features, with examples
+
+| Feature | Example |
+|---|---|
+| **Ask your PDFs** (Study Library) | Add your biology notes, ask "What are the stages of mitosis?", get the answer with pages 14 and 15 cited. |
+| **Scanned pages** (OCR) | A photographed class note becomes searchable text (printed text only). |
+| **Compare papers** (Research Studio) | Ask "Compare the methods of these papers" across several PDFs; build a literature-review table and export it to Excel. |
+| **Flashcards** (Practice) | Make 10 cards from a chapter, review them with spaced boxes (1, 3, 7, 14, 30 days), export to Anki. |
+| **PDF/Word to Markdown** (Converter) | Turn lecture slides or a Word file into clean notes with headings, lists and tables. |
+| **Understand a dataset** (Dataset Lab) | Load a CSV, see missing values and charts, get rule-based ML advice and a quick baseline. |
+| **Track your study** (Activity) | Daily goal, streak, focus timer, one-click backup of all your data. |
+| **Export** | Save a chat as Markdown, Word, PDF or Excel. |
+
+## Screenshots
 
 | | |
 |---|---|
-| <img src="assets/study-library.png" width="440"><br>**Study Library**: PDF Q&A with page citations, OCR for scans, export to Word / PDF / Excel | <img src="assets/converter.png" width="440"><br>**Converter**: PDF and Word to Markdown (headings, lists, tables, links) |
-| <img src="assets/practice.png" width="440"><br>**Practice**: flashcards from your sources with spaced review | <img src="assets/documentation.png" width="440"><br>**Docs**: 15-section technical documentation inside the app |
-
-Also: **Research Studio** (multi-paper questions, literature-review table), **Dataset Lab** (data checks, charts, rule-based ML advice, quick baseline) and an **Activity** dashboard (study time, goals, backup).
+| <img src="assets/study-library.png" width="440"><br>**Study Library** | <img src="assets/converter.png" width="440"><br>**Converter** |
+| <img src="assets/practice.png" width="440"><br>**Practice** | <img src="assets/documentation.png" width="440"><br>**Docs inside the app** |
 
 ## How it works
 
@@ -44,7 +68,17 @@ cd personal-study-room
 ./run.sh                                           # opens http://localhost:8501
 ```
 
-Needs Python 3.12, about 8 GB free RAM and 10 GB disk. The first upload downloads the embedding model (about 130 MB). `bash check_setup.sh` checks your setup.
+Needs Python 3.12, about 8 GB free RAM and 10 GB disk. **Do this part while you have internet:** the first PDF you add downloads the search model (about 130 MB). After that, everything works offline. `bash check_setup.sh` checks your setup.
+
+## How to use (5 steps)
+
+1. Start Ollama if needed (`ollama serve`) and run `./run.sh`.
+2. Open **Study Library** and press **Library** (top right).
+3. Add a PDF under **Sources** and wait for **✓ Ready**.
+4. Type a question at the bottom and press Enter.
+5. Click a page button under the answer to check it against the original page.
+
+The full guide, with every tool, limits and fixes, is in the **[User Manual](docs/USER_MANUAL.md)** (also inside the app under **User guide**).
 
 ## Tech stack
 
@@ -53,6 +87,7 @@ Python · Streamlit · Plotly · three.js · Ollama · sentence-transformers (BG
 ## Status and honest limits
 
 - **52 automated tests pass.** The app was also checked in a headless browser with a stand-in model.
+- **Offline use is designed in but not yet tested during a real outage.** Turn Wi-Fi off once and try it before you rely on it.
 - **Real answer quality and speed are not measured yet.** A 3B model on a CPU can miss details, so check the cited page.
 - OCR reads printed text only. No login: do not expose the app to the internet.
 
@@ -60,6 +95,7 @@ Python · Streamlit · Plotly · three.js · Ollama · sentence-transformers (BG
 
 | | |
 |---|---|
+| [`docs/USER_MANUAL.md`](docs/USER_MANUAL.md) | **User manual**: set-up, every tool, fixes |
 | [`docs/PROJECT_NOTES.md`](docs/PROJECT_NOTES.md) | Build notes and phase history |
 | [`docs/PORTFOLIO.md`](docs/PORTFOLIO.md) | Portfolio write-up |
 | [`docs/TESTING_STATUS.md`](docs/TESTING_STATUS.md) | What is tested, and the checklist |

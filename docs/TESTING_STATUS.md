@@ -1,6 +1,6 @@
 # 🧪 Testing Status — Personal Study Room
 
-**Current build:** v23 · Phase 18 (`personal-study-room-v20-full.zip` + `personal-study-room-v21-patch.zip`)
+**Current build:** v24 · Phase 19 (`personal-study-room-v20-full.zip` + `personal-study-room-v21-patch.zip`)
 **Last updated:** 2026-11-24
 
 This file answers three questions:
@@ -249,7 +249,7 @@ Then hard-refresh the browser tab (**Ctrl+Shift+R**) and fill the **Your result*
 
 | # | Test | Expected | Your result |
 |---|---|---|---|
-| 1 | Sidebar bottom (open the app first) | `Version v23 · Phase 18` | ☐ |
+| 1 | Sidebar bottom (open the app first) | `Version v24 · Phase 19` | ☐ |
 | 2 | Look of the page | Cream background, lavender left menu, navy active "Study Library" button | ☐ |
 | 3 | Header | Green pill "Connected · qwen2.5:3b" | ☐ |
 | 4 | Upload a **text** PDF | ✓ Ready + chunk count | ☐ |
@@ -438,3 +438,11 @@ Tested by me: the icon the page serves (fetched in headless Chromium) is 32x32 a
 | 102 | github.com/Shimu-I/personal-study-room | README shows the hero picture, the 2x2 screenshots, the diagram; the root has only code, scripts, LICENSE and README (trackers are in `docs/`) | ☐ not tested |
 
 Tested by me: headless Chromium, pages open at scroll position 0 after switching tools; screenshots in `assets/` taken from a clean copy with no personal data and show empty states (no answers). Not tested: how GitHub renders the README tables.
+
+### v24 additions (items 103–104)
+| # | Where | What to check | Status |
+|---|---|---|---|
+| 103 | **Offline test.** With the model downloaded and one PDF already added: turn Wi-Fi off (or unplug the router), restart the app, add a PDF and ask a question | Everything works with no internet and no long wait when the search model loads. **Tell me what happens** | ☐ not tested |
+| 104 | README and `docs/USER_MANUAL.md` on GitHub | Summary, problem (no power or Wi-Fi), features with examples and the manual read correctly; every command in the manual works | ☐ not tested |
+
+Tested by me: the change makes the search model load from local files first and download only if it was never downloaded (the library option exists in sentence-transformers 3.0.1; my sandbox uses a stand-in model, so I could not run the real one). Not tested: a real internet outage, or battery life while running the model.

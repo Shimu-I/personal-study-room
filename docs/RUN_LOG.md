@@ -7,7 +7,7 @@ the status below is based only on what you've shown me in this chat
 **Legend:** ✅ confirmed (you showed me it working) · ⏳ pending (I gave it to you, no confirmation yet) · ❓ unknown / needs a check
 
 > **Quick way to know what you're running:** from v8 on, the app shows
-> `Version v24 · Phase 19` (v23), `Version v22 · Phase 17` (v22), `Version v21 · Phase 16` (v21), `Version v20 · Phase 15` (v20), `Version v19 · Phase 14` (v19), `Version v18 · Phase 13` (v18), `Version v17 · Phase 12` (v17), `Version v16 · Phase 11` (v16), `Version v15 · Phase 10` (v15), `Version v14 · Phase 9` (v14), `Version v13 · Phase 8` (v13), `Version v12 · Phase 7` (v12), `Version v11 · Phase 6` (v11), `Version v10 · Phase 5` (v10), `Version v9 · Phase 4` (v9) or `Version v8 · Phase 3.9` (v8) at the bottom of the left sidebar. If it shows
+> `Version v25 · Phase 20` (v23), `Version v22 · Phase 17` (v22), `Version v21 · Phase 16` (v21), `Version v20 · Phase 15` (v20), `Version v19 · Phase 14` (v19), `Version v18 · Phase 13` (v18), `Version v17 · Phase 12` (v17), `Version v16 · Phase 11` (v16), `Version v15 · Phase 10` (v15), `Version v14 · Phase 9` (v14), `Version v13 · Phase 8` (v13), `Version v12 · Phase 7` (v12), `Version v11 · Phase 6` (v11), `Version v10 · Phase 5` (v10), `Version v9 · Phase 4` (v9) or `Version v8 · Phase 3.9` (v8) at the bottom of the left sidebar. If it shows
 > nothing, you're on v7 or older.
 
 ---
@@ -39,9 +39,10 @@ the status below is based only on what you've shown me in this chat
 | v21 | `personal-study-room-v21-patch.zip` | Patch: fixed top bar, readable disabled/hint text | ✅ installed (files copied) | |
 | v22 | `personal-study-room-v22-patch.zip` | Patch: browser-tab logo removed; installer clean-up fixed | ✅ installed and pushed | |
 | v23 | `personal-study-room-v23-patch.zip` | Patch: short visual README, trackers moved to `docs/`, scroll fix, repo links | ✅ installed and pushed | |
-| **v24** | `personal-study-room-v24-patch.zip` | **Patch**: README summary/problem/features/examples, User Manual, offline model loading | ⏳ **pending — run after v23** | |
+| v24 | `personal-study-room-v24-patch.zip` | Patch: README summary/problem/features, User Manual, offline model loading | ⏳ install in progress | |
+| **v25** | `personal-study-room-v25-patch.zip` | **Patch**: README and portfolio rewritten to the templates | ⏳ **pending — run after v24** | |
 
-👉 **Use the v20 full zip, then the v21 to v24 patches.** Each later improvement comes as a patch zip with an `install.sh`. The v20 zip is the complete project.
+👉 **Use the v20 full zip, then the v21 to v25 patches.** Each later improvement comes as a patch zip with an `install.sh`. The v20 zip is the complete project.
 
 ## 2. One-time commands still pending
 
@@ -76,11 +77,11 @@ unzip into a temporary folder and copy it in:
 
 If you only want the Phase 8 files on top of v12, ask for a file list; the full zip is the supported route.
 
-## 3. Things to check after applying v24
+## 3. Things to check after applying v25
 
 | ☐ | Check | Expected |
 |---|---|---|
-| ☐ | Library panel bottom (open **Library**) | `Version v24 · Phase 19` |
+| ☐ | Library panel bottom (open **Library**) | `Version v25 · Phase 20` |
 | ☐ | Click **Practice**, add a PDF, **Make cards** | Cards appear in **Review** with a source page |
 | ☐ | Activity → **Run speed test** | Seconds to first word and words per second |
 | ☐ | Click **Activity** | Cards, charts and the log table appear |

@@ -1,6 +1,6 @@
 # 📊 PROGRESS — Personal Study Room
 
-**Last updated:** 2026-11-24 · **Current build:** v24 · Phase 19 · **Zip to use:** `personal-study-room-v22-patch.zip` (small update on top of v21, installed with its `install.sh`)
+**Last updated:** 2026-12-12 · **Current build:** v25 · Phase 20 · **Zip to use:** `personal-study-room-v25-patch.zip` (small update on top of v20 to v24, installed with its `install.sh`)
 
 This is the one-page dashboard. Details live in `RUN_LOG.md` (what to run)
 and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
@@ -9,7 +9,7 @@ and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
 
 ## 1. How far are we?
 
-**Phases built: 19 of 19 (Phases 1–19, counting 3.5–3.9 as part of Phase 3). Tested by you: 3 of 19.**
+**Phases built: 20 of 20 (Phases 1–20, counting 3.5–3.9 as part of Phase 3). Tested by you: 3 of 20.**
 
 `[████████████████████]  100 % built`
 
@@ -35,7 +35,7 @@ and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
 | 17 | Browser-tab logo removed (transparent tab icon), safer patch installer (v22 patch) | ✅ | ⏳ not yet |
 | 18 | Short visual README with screenshots, trackers moved into `docs/`, scroll-to-top fix for the fixed bar, repo links filled in (v23 patch) | ✅ | ⏳ not yet |
 | 19 | README with summary, problem (no power or Wi-Fi), features with examples; User Manual; embedding model loads from disk first so it never waits for the internet (v24 patch) | ✅ | ⏳ not yet |
-| 17 | Browser-tab logo removed; installer clean-up made safe (v22 patch) | ✅ | ⏳ not yet |
+| 20 | README and portfolio rewritten to the two templates (developer README with Failure Cases and Reproduce Results; 299-word case study) (v25 patch) | ✅ | ⏳ not yet |
 
 ---
 
@@ -46,10 +46,10 @@ and `TESTING_STATUS.md` (every test). Tick the boxes yourself.
 | ✅ Checks passed by **you** (real machine) | **4** |
 | ❌ Problems **you** found (all fixed in code, not re-tested by you) | **3** |
 | ✅ Checks passed by **me** (sandbox, fake Ollama) | **85** (+ **52** automatic tests inside the project) |
-| ☐ **Items left for you to test (v20 checklist)** | **97** |
+| ☐ **Items left for you to test (v25 checklist)** | **105** |
 | ☐ One-time setup steps pending (see `RUN_LOG.md`) | **6** |
 
-**Your remaining work in total: 6 setup steps + 104 tests.** The tests take
+**Your remaining work in total: 6 setup steps + 105 tests.** The tests take
 roughly 110–150 minutes once the app is running.
 
 ---
@@ -58,9 +58,9 @@ roughly 110–150 minutes once the app is running.
 
 1. ☐ `sudo apt install tesseract-ocr`
 2. ☐ Use the v20 full zip, then the v21 patch (`bash install.sh`) (commands in `RUN_LOG.md`)
-3. ☐ Restart the app, hard-refresh (Ctrl+Shift+R); check the footer says `Version v24 · Phase 19`
+3. ☐ Restart the app, hard-refresh (Ctrl+Shift+R); check the footer says `Version v25 · Phase 20`
 4. ☐ Re-upload your PDFs in the chat you want; press **Run OCR** on scanned ones
-5. ☐ Work through the 104-item checklist in `TESTING_STATUS.md` §4
+5. ☐ Work through the 105-item checklist in `TESTING_STATUS.md` §4
 6. ☐ Tell me results (screenshots / "item 7 failed") so I can fix before Phase 5
 
 ---
@@ -73,4 +73,4 @@ roughly 110–150 minutes once the app is running.
 
 ## 5. History of zips
 
-v1 ✅ ran · v2 ✅ ran · v3 ✅ ran · v4 ✅ applied · v5–v19 ⏳ superseded by v20 · v20 = full project zip · **v21 = small patch on top of v20 (fixed top bar, readable text), use v20 then v21**
+v1 ✅ ran · v2 ✅ ran · v3 ✅ ran · v4 ✅ applied · v5–v19 ⏳ superseded by v20 · v20 = full project zip · v21 to v23 patches ✅ installed and pushed · v24 (README, User Manual, offline model load) ⏳ install in progress · **v25 = README and portfolio rewritten to the templates (patch, run after v24)**

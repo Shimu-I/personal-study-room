@@ -1,6 +1,6 @@
 # 🧪 Testing Status — Personal Study Room
 
-**Current build:** v24 · Phase 19 (`personal-study-room-v20-full.zip` + `personal-study-room-v21-patch.zip`)
+**Current build:** v25 · Phase 20 (`personal-study-room-v20-full.zip` + `personal-study-room-v21-patch.zip`)
 **Last updated:** 2026-11-24
 
 This file answers three questions:
@@ -249,7 +249,7 @@ Then hard-refresh the browser tab (**Ctrl+Shift+R**) and fill the **Your result*
 
 | # | Test | Expected | Your result |
 |---|---|---|---|
-| 1 | Sidebar bottom (open the app first) | `Version v24 · Phase 19` | ☐ |
+| 1 | Sidebar bottom (open the app first) | `Version v25 · Phase 20` | ☐ |
 | 2 | Look of the page | Cream background, lavender left menu, navy active "Study Library" button | ☐ |
 | 3 | Header | Green pill "Connected · qwen2.5:3b" | ☐ |
 | 4 | Upload a **text** PDF | ✓ Ready + chunk count | ☐ |
@@ -446,3 +446,10 @@ Tested by me: headless Chromium, pages open at scroll position 0 after switching
 | 104 | README and `docs/USER_MANUAL.md` on GitHub | Summary, problem (no power or Wi-Fi), features with examples and the manual read correctly; every command in the manual works | ☐ not tested |
 
 Tested by me: the change makes the search model load from local files first and download only if it was never downloaded (the library option exists in sentence-transformers 3.0.1; my sandbox uses a stand-in model, so I could not run the real one). Not tested: a real internet outage, or battery life while running the model.
+
+### v25 addition (item 105)
+| # | Where | What to check | Status |
+|---|---|---|---|
+| 105 | GitHub README and `docs/PORTFOLIO.md` | Read both: every command, number and claim is true for your machine. **Tell me anything wrong or missing** (the Failure Cases table says the v4 problems were not re-tested with the real model) | ☐ not tested |
+
+Documentation only: no code changed in v25.

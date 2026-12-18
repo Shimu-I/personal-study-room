@@ -122,18 +122,24 @@
     });
     pages.forEach(function (p) { if (found.indexOf(p) < 0) { p.userData.target = null; p.userData.scaleTarget = 1; p.userData.opacityTarget = 0.28; } });
     resultEl.textContent = "Closest passages: pages " + found.map(function (p) { return p.userData.num; }).join(", ");
-    resultEl.className = "tag on"; hintEl.style.opacity = 0;
-    foundUntil = performance.now() + 4200; pulse = 1;
+    resultEl.className = "tag on"; hintEl.textContent = "Click empty space to go back"; hintEl.style.opacity = 1;
+    foundUntil = performance.now() + 6000; pulse = 1;
   }
   function reset() {
-    found = []; resultEl.className = "tag"; hintEl.style.opacity = 1; hintEl.textContent = "Click another page";
+    found = []; resultEl.className = "tag"; hintEl.style.opacity = 1; hintEl.textContent = "Click a page to ask a question"; canvas.style.cursor = "default";
     pages.forEach(function (p) { p.userData.target = null; p.userData.scaleTarget = 1; p.userData.opacityTarget = 1; });
   }
+  // Click rules: a page asks a question; empty space (or the same page again) goes back to the start.
   canvas.addEventListener("click", function (ev) {
     setPointer(ev);
-    ask(pick() || pages[Math.floor(Math.random() * pages.length)]);
+    var hit = pick();
+    if (found.length) { if (hit && found.indexOf(hit) < 0) ask(hit); else reset(); }
+    else if (hit) { ask(hit); }
   });
-  canvas.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); ask(pages[Math.floor(Math.random() * pages.length)]); } });
+  canvas.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape") { reset(); }
+    else if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); if (found.length) reset(); else ask(pages[Math.floor(Math.random() * pages.length)]); }
+  });
 
   // ---- animation
   var clock = new THREE.Clock(), tmp = new THREE.Vector3(), visible = true;
@@ -153,6 +159,7 @@
 
     var h = found.length ? null : pick();
     if (h !== hovered) { hovered = h; canvas.style.cursor = h ? "pointer" : "default"; }
+    if (found.length) canvas.style.cursor = "pointer";
 
     pages.forEach(function (p) {
       var d = p.userData, flying = !!d.target;

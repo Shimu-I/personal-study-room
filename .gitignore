@@ -22,3 +22,8 @@ chat_history/*
 documents/practice/*
 settings.json
 assets/*.tmp
+
+# patch downloads
+*-patch.zip
+psr-patch-*/
+personal-study-room-v*-patch*/

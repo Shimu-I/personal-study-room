@@ -1,6 +1,6 @@
 # 🧪 Testing Status — Personal Study Room
 
-**Current build:** v26 · Phase 21 (`personal-study-room-v20-full.zip` + `personal-study-room-v21-patch.zip`)
+**Current build:** v25 · Phase 20 (`personal-study-room-v20-full.zip` + `personal-study-room-v21-patch.zip`)
 **Last updated:** 2026-11-24
 
 This file answers three questions:
@@ -249,7 +249,7 @@ Then hard-refresh the browser tab (**Ctrl+Shift+R**) and fill the **Your result*
 
 | # | Test | Expected | Your result |
 |---|---|---|---|
-| 1 | Sidebar bottom (open the app first) | `Version v26 · Phase 21` | ☐ |
+| 1 | Sidebar bottom (open the app first) | `Version v25 · Phase 20` | ☐ |
 | 2 | Look of the page | Cream background, lavender left menu, navy active "Study Library" button | ☐ |
 | 3 | Header | Green pill "Connected · qwen2.5:3b" | ☐ |
 | 4 | Upload a **text** PDF | ✓ Ready + chunk count | ☐ |
@@ -453,10 +453,3 @@ Tested by me: the change makes the search model load from local files first and 
 | 105 | GitHub README and `docs/PORTFOLIO.md` | Read both: every command, number and claim is true for your machine. **Tell me anything wrong or missing** (the Failure Cases table says the v4 problems were not re-tested with the real model) | ☐ not tested |
 
 Documentation only: no code changed in v25.
-
-### v26 addition (item 106)
-| # | Where | What to check | Status |
-|---|---|---|---|
-| 106 | Home, 3D pages | Click a page: three pages come forward. Click empty space: everything goes back at once. Clicking another page asks again. It also goes back by itself after 6 seconds, and Esc works | ☐ not tested |
-
-Tested by me: headless Chromium (page click, empty click, second question, 6-second timeout, no errors). Not tested: touch screens.

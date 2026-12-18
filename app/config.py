@@ -12,8 +12,8 @@ the model later is a one-line edit instead of hunting through the code.
 # (Ollama doesn't publish separate "base" models — qwen2.5:3b IS the
 # instruct-tuned version, even without "-instruct" in the tag.)
 # Shown in the sidebar footer so you always know which update you are running.
-# (Matches the zip name: personal-study-room-v26-... -> "v26".)
-APP_VERSION = "v26 · Phase 21"
+# (Matches the zip name: personal-study-room-v25-... -> "v25".)
+APP_VERSION = "v25 · Phase 20"
 
 DEFAULT_MODEL = "qwen2.5:3b"
 
